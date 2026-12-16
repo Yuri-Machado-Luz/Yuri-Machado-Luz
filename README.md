@@ -6,7 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/yurimachado.dev.br-000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yurimachado.dev.br)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?&logo=linkedin&logoColor=white)](https://linkedin.com/in/yurimachadoluz0311)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?&logo=linkedin&logoColor=white)](https://linkedin.com/in/yurimachadoluz)
 [![Email](https://img.shields.io/badge/Email-EA4335?&logo=gmail&logoColor=white)](mailto:yurimachadoluz@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366&logo=whatsapp&logoColor=white)](https://wa.me/5511949359394)
 
